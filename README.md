@@ -4,8 +4,9 @@
 
 **Right numbers, wrong story? Keep LLM-drafted financial text within its input.**
 
-*Code and data for the paper* **"Right Numbers, Wrong Story: When LLMs Narrate Financial Changes Beyond Their Inputs"** *(under review).*
+*Code and data for the paper* **["Right Numbers, Wrong Story: When LLMs Narrate Financial Changes Beyond Their Inputs"](https://arxiv.org/abs/2611.26968)** *(under review).*
 
+[![arXiv](https://img.shields.io/badge/arXiv-2611.26968-b31b1b.svg)](https://arxiv.org/abs/2611.26968)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![No model call](https://img.shields.io/badge/edit-no%20model%20call-brightgreen)
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
