@@ -4,7 +4,7 @@
 
 **Right numbers, wrong story? Keep LLM-drafted financial text within its input.**
 
-*Code and data for the paper* **["Right Numbers, Wrong Story: When LLMs Narrate Financial Changes Beyond Their Inputs"](https://arxiv.org/abs/2611.26968)** *(under review).*
+*Code and data for the paper* **["Right Numbers, Wrong Story: When LLMs Narrate Financial Changes Beyond Their Inputs"](https://arxiv.org/abs/2611.26968)** *(AAAI-27 FinFM Workshop).*
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.26968-b31b1b.svg)](https://arxiv.org/abs/2611.26968)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
@@ -12,6 +12,10 @@
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
 </div>
+
+## 📢 News
+
+- **[2026-12]** FrameCheck has been accepted at the [AAAI-27 Workshop on Foundation Models and Generative AI for Finance (FinFM)](https://finfm.finhorizons.org/), Montréal, Canada, February 22, 2027.
 
 ---
 
